@@ -7,7 +7,7 @@ Minimal FastAPI backend for the Internship Application Tracker.
 Run from the `backend` folder:
 
 ```bash
-cd /Users/advikvermani/Documents/VSCode/vibe-practice/backend
+cd ..../backend
 python3 -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
@@ -15,7 +15,7 @@ pip install -r requirements.txt
 ## Run the backend
 
 ```bash
-cd /Users/advikvermani/Documents/VSCode/vibe-practice/backend
+cd ..../backend
 uvicorn main:app --reload --host 0.0.0.0 --port 8000
 ```
 
